@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Dice App</string>
+    <string name="roll_dice_fab">Roll Dice Fab</string>
+    <string name="roll_dice">Roll Dice</string>
+    <string name="background_dice">Background Dice</string>
+    <string name="user_instructions">Please choose the number of dice:</string>
+    <string name="default_dice_result">0</string>
+    <string name="show_history">Show History</string>
+    <string name="clear_history">Clear History</string>
+    <string name="about">About</string>
+    <string name="about_string">This Dice Roller App was created by Avi Weiner as part of MCOO 255 in the Fall \'25 semester</string>
+
+    <string-array name="dice_options">
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+</resources>

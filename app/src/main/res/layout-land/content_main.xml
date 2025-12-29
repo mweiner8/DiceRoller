@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="@dimen/medium_padding"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline_center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.5" />
+
+    <TextView
+        android:id="@+id/tv_instructions"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/user_instructions"
+        android:textStyle="bold"
+        android:gravity="start"
+        android:textColor="?attr/colorTertiary"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/spinner_dice_count"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/guideline_center"
+        app:layout_constraintVertical_chainStyle="packed"
+        android:layout_marginEnd="@dimen/small_margin"/>
+
+    <Spinner
+        android:id="@+id/spinner_dice_count"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="@dimen/medium_margin"
+        app:layout_constraintTop_toBottomOf="@id/tv_instructions"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/guideline_center"
+        android:layout_marginEnd="@dimen/small_margin" />
+
+    <ImageView
+        android:id="@+id/image_view_dice"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@string/background_dice"
+        android:scaleType="fitCenter"
+        android:src="@drawable/background_dice"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/guideline_center"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_dice_result"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/default_dice_result"
+        android:textSize="80sp"
+        android:textColor="?attr/colorSecondary"
+        android:textStyle="bold"
+        android:freezesText="true"
+        app:layout_constraintTop_toTopOf="@id/image_view_dice"
+        app:layout_constraintBottom_toBottomOf="@id/image_view_dice"
+        app:layout_constraintStart_toStartOf="@id/image_view_dice"
+        app:layout_constraintEnd_toEndOf="@id/image_view_dice" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
